@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<head>
+    <title>CV</title>
+    <style>
+        body{
+            background-color: lightgrey;
+            margin: 2px;
+            border: thick solid black;
+            padding-left: 3px;
+            padding-right: 3px;
+           
+        }
+        nav{
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+            padding-right: 10px;
+            background-color: azure;
+            height: 40px;
+            border: thin solid grey;
+        }
+        .a{
+            background-color: black;
+            color: white;
+            text-decoration: none;
+            padding-top: 5px;
+            border-radius: 5px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+            
+        }
+        .a:hover{
+            background-color: white;
+            color: black;
+            box-shadow: 3px 3px 5px;
+        }
+        #pai{
+             background-color: black;
+            color: white;
+        }
+        #pai:hover{
+            background-color: white;
+            color: black;
+            
+        }
+        hr{
+            border: thin solid gray;
+            height: 2px;
+            background-color: white;            
+        }
+        .link{
+            text-decoration: dashed;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Curriculum Vitae</h1>
+            <nav>
+                <a href="#Home" class="a">Home</a>
+                <a href="#About" class="a">About</a>
+                <a href="#Contact form" class="a">Contact form</a>     
+            </nav>
+    </header>
+    <main  >
+        <section id ="Home">
+            <u><h2>Profile</h2></u>
+            <h2>T Akshatha Pai</h2>
+            <p>mangolure| +91-9353634282| <a href="https://www.linkedin.com/in/akshatha-pai93" class="link">www.linkedin.com/in/akshatha-pai93</a>|
+            <a href="https://github.com/akshatha-pai93" class="link">www.github.com/akshatha-pai93</a>|
+<!--            <a href="https://www.instagram.com/akshathapai_06"class="link">Instagram</a></p>  -->
+            <article>
+                <u><h2>Self Introduction</h2></u>                
+                <p>
+                    I am Akshatha Pai.<br>
+                    Motivated student pursuing a degree in Computer Science, <br>
+                    equipped with foundational knowledge in programming and problem solving.<br>
+                    strong organizational skills demonstrated through academic projects and extracurricular activities.<br>
+                    Eager to develop practical skill and contribute to collaborative  work enviornments.<br>                
+                </p>
+            </article>
+            <hr>
+        </section>
+        <section id="About">
+            <u><h2>About Me</h2></u>
+            <article>
+                <u><h3>Experience(Education)</h3></u>
+                <p>
+                <br>
+                Bachelor of Science in Computer Science.<br>
+                [Alva's College (Autonomus)],[Moodbidri]-[2028]<br>
+                <br>
+
+                Class 12th (senior secondary)<br>
+                [Alva's P.U College],[moodbidri]-[2025] <br>
+                Board:[state],Percentage:[90.16%]<br>
+                <br>
+
+                Class 10th (Secondary)<br>
+                [Alva's English Medium High School],[Moodbidri]-[2023] <br>
+                Board:[state],Percentage:[97.76%] <br>
+                <br>               
+                </p>
+                <u><h3>Hobbies</h3></u>
+                <ul>
+                    <li>volenteering in social events.</li>
+                    <li>coding mini projects and exploring new technologies.</li>
+                    <li>Reading tech blogs and tutorials.</li>
+                    <li>Playing badminton and fitness activities.</li>                         
+                </ul>
+                <u><h3>Skills</h3></u>
+                <ul>
+                    <li>C, C++, HTML, CSS, JavaScript, python.</li>
+                    <li>Front-End and Back-End development</li>
+                    <li>Problem-solving and analytical thinging.</li>
+                </ul>              
+                <u><h3>language</h3></u>
+                <ul>
+                    <li>English-Fluent(Spoken and written)</li>
+                    <li>Hindi-(Spoken and written)</li>
+                    <li>kannada-Conversational</li>
+                    <li>Tulu,Konkani-Native</li>
+                </ul>              
+           </article>
+        </section>
+        <hr>
+       <section id="Contact form">
+            <u><h2>Contact Form</h2></u>
+            <form action="/contact" method="post">
+                <u><h3>to Contact me</h3></u>
+                <label for="fname">Frist name:</label><br>
+                <input type="text"id="fname" name="fname" ><br> 
+                <label for="lname">Last name:</label><br>
+                <input type="text"id="lname" name="lname"><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email"id="email" name="email"><br> 
+                <label for="pho">Mobile Number:</label><br>
+                <input type="number"id="pho" name="pho"><br> 
+                <center><input type="submit" id="pai" value="Send"></center>         <!--onclick="showAlert()"-->
+            </form>           
+        </section>     
+        <hr>         
+        
+    </main>
+    <footer>
+        <p>&COPY;2025 my blog</p>
+    </footer>
+  <!--      <script>
+        //1.Using alert to show a message
+        function showAlert()
+        { alert("sorry we are unable to connect you"); }   
+        </script>     -->
+</body>
+</html>
